@@ -1,0 +1,16 @@
+name: FourSeasonsFrostDungeon
+version: 2.0.2
+main: town.fourseasons.frostridge.FrostDungeonPlugin
+api-version: '1.21'
+depend: [MythicMobs, ModelEngine, FastAsyncWorldEdit]
+softdepend: [MMOCore, Multiverse-Core, FourSeasonsLegendary, FourSeasonsBossesRise]
+description: Per-team Frost Ridge Mine instances with void templates and named areas
+commands:
+  frdungeon:
+    description: Team dungeon entrance and template administration
+    usage: /frdungeon enter <id>|status|template create/build/tp <id>|portal|leave|rejoin|claim|return
+permissions:
+  fourseasons.frostdungeon.admin:
+    default: op
+  fourseasons.frostdungeon.play:
+    default: true

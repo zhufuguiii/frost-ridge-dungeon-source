@@ -1,0 +1,36 @@
+# Existing v1 config can remain. Missing v2 values use these defaults in code.
+instances:
+  # 0 = no fixed concurrent team limit. Set a positive number to limit new instances.
+  max-active: 0
+  capacity-schema: 1
+safety:
+  block-boundary: true
+  void-return: true
+party:
+  minimum: 1
+  maximum: 5
+  allow-solo: true
+  entry-schema: 1
+  abandon-grace-seconds: 60
+  run-timeout-minutes: 60
+  completion-timeout-minutes: 10
+completion:
+  auto-reset: true
+  reset-delay-seconds: 300
+limits:
+  enabled: true
+  completions-per-hour: 4
+combat:
+  level: 1.0
+  wave-base-count: 8
+  wave-per-extra-player: 2
+  keep-inventory-on-death: true
+  protect-map: true
+  block-escape-teleports: true
+  claim-requires-treasure-room: true
+rewards:
+  items:
+    DIAMOND: 6
+    EMERALD: 12
+    GOLD_INGOT: 8
+  commands: []
